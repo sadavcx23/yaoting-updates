@@ -1,10 +1,10 @@
 {
-  "version": "1.5.4",
-  "notes": "v1.5.4 更新内容：十款游戏全面接入 pixelfx 244 种像素特效。战斗出招/技能释放/突破升级/对局胜利均有对应像素特效，修仙与像素世界额外加入常驻氛围特效（落叶/萤火虫）。包含 v1.5.3 全部修复。",
-  "fileName": "曜庭-1.5.4-win.zip",
+  "version": "1.5.5",
+  "notes": "v1.5.5 更新内容：修复多更新源回退时旧缓存掩盖新版本（并行请求全部源并取最大版本号），保证检测到最新版。包含 v1.5.4 全部 pixelfx 像素特效。",
+  "fileName": "曜庭-1.5.5-win.zip",
   "parts": [
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.4/Yaoting-1.5.4-win.zip.001",
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.4/Yaoting-1.5.4-win.zip.002"
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.5/Yaoting-1.5.5-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.5/Yaoting-1.5.5-win.zip.002"
   ],
   "download": "",
   "mirror": ""
