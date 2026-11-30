@@ -1,6 +1,11 @@
 {
-  "version": "1.5.1",
-  "notes": "v1.5.1 更新内容：\n1. 修复西游杀新手引导关不掉（引导框叠加+双引导冲突）\n2. 修复自走棋主菜单按钮无反应（Babylon 引擎本地化，不再依赖 CDN）\n3. 修复中国象棋黑屏（Three.js 本地化 + 杀法训练营数据损坏修复）\n4. 修复星创纪元 SharedCoreAPI 报错\n5. 修复赛尔号训练家联盟面板报错\n6. 修复背景自定义图片选择不了\n7. BGM 新增「检测音乐软件」：自动读取网易云/QQ音乐/酷狗/酷我曲库\n8. 全项目去除 CDN 依赖，断网不卡\n9. 新增自动检测更新功能",
-  "download": "https://github.com/sadavcx23/yaoting-updates",
+  "version": "1.5.4",
+  "notes": "v1.5.4 更新内容：十款游戏全面接入 pixelfx 244 种像素特效。战斗出招/技能释放/突破升级/对局胜利均有对应像素特效，修仙与像素世界额外加入常驻氛围特效（落叶/萤火虫）。包含 v1.5.3 全部修复。",
+  "fileName": "曜庭-1.5.4-win.zip",
+  "parts": [
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.4/Yaoting-1.5.4-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.4/Yaoting-1.5.4-win.zip.002"
+  ],
+  "download": "",
   "mirror": ""
 }
