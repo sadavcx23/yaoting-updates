@@ -1,10 +1,10 @@
 {
-  "version": "1.5.5",
-  "notes": "v1.5.5 更新内容：修复多更新源回退时旧缓存掩盖新版本（并行请求全部源并取最大版本号），保证检测到最新版。包含 v1.5.4 全部 pixelfx 像素特效。",
-  "fileName": "曜庭-1.5.5-win.zip",
+  "version": "1.5.6",
+  "notes": "v1.5.6 更新内容：修复点「下载更新」报 Failed to fetch（Gitee 附件直链无 CORS 头）。下载改为本机服务器代理：自动分卷下载+合并，完成后直接保存到「下载」文件夹。包含 v1.5.5 全部修复与 pixelfx 像素特效。",
+  "fileName": "曜庭-1.5.6-win.zip",
   "parts": [
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.5/%E6%9B%9C%E5%BA%AD-1.5.5-win.zip.001",
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.5/%E6%9B%9C%E5%BA%AD-1.5.5-win.zip.002"
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.6/%E6%9B%9C%E5%BA%AD-1.5.6-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.6/%E6%9B%9C%E5%BA%AD-1.5.6-win.zip.002"
   ],
   "download": "",
   "mirror": ""
