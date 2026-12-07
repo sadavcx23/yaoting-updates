@@ -1,10 +1,10 @@
 {
-  "version": "1.5.7",
-  "notes": "v1.5.7 更新内容：十款游戏 pixelfx 接入后全量逐按钮回归测试，共修复 16 个 bug（修仙2：prompt替换+存档兜底；高武4：panel/modal兼容；斗罗2：魂技选择卡+工匠面板；西游杀3：单机404+多存档槽+弹窗层级；赛尔3：EVTrain/HeldPanel挂载+空图鉴分类；象棋1：更新日志防御性收窄；自走棋1：主菜单遮罩拦截顶部按钮+操作提示主菜单可用）。",
-  "fileName": "yaoting-1.5.7-win.zip",
+  "version": "1.5.8",
+  "notes": "v1.5.8 更新内容（第十四批玩法对标，十款各加一项玩法）：斗罗大陆·魂兽图鉴与悬赏榜（五档图鉴+称号攻击加成+每7天3条悬赏+碎片换魂骨）；六界星主·星际藏宝图（4碎片拼合→指定世界航行90回合→挖掘得资源/遗物）；全球高武·天骄榜（50席NPC按战力混排+每日3次限位挑战+天骄令按名次产出）；全球自走棋·无尽试炼（12种强化爬塔+积分换开局金币）；赛尔号·精灵竞技场（七段位三星制3v3车轮战+赛季结算+竞技商店）；西游杀·妖王洞府与装备锻造（九层妖王+精铁/玄铁/妖丹/妖王令+四档品质锻造强化洗练）；像素开放世界·宠物对战斗兽场（5战兽6战技+连胜金币）；星创纪元·殖民星开发（3颗殖民星+四类星球按天数产出+海盗与稀有矿事件）；修仙重开·开宗立派（四殿建设+弟子/讲道/宗门战+跨世保留）；中国象棋·打谱学习（三谱猜下一手+棋力与连胜）。另修复西游杀权威源单机/联机跳转路径错误。",
+  "fileName": "yaoting-1.5.8-win.zip",
   "parts": [
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.7/yaoting-1.5.7-win.zip.001",
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.7/yaoting-1.5.7-win.zip.002"
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.8/yaoting-1.5.8-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.8/yaoting-1.5.8-win.zip.002"
   ],
   "download": "",
   "mirror": ""
