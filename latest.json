@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
-  "notes": "v1.6.1 联机打磨：像素开放世界恢复同屏可见——房间里好友会以 LPC 立绘出现在你的地图上，带名字与朝向，位置每 0.3 秒同步，走哪跟哪；修复上一版联机模块覆盖掉像素原有同屏逻辑、人物状态只剩等级战力的问题。顺手修好聊天昵称显示为「好友」的小毛病。其余九款切磋与异步挑战不变。",
-  "fileName": "yaoting-1.6.1-win.zip",
+  "version": "1.6.2",
+  "notes": "v1.6.2 后期目标：右侧新增 📜 面板，八款游戏各接三档后期目标——斗罗魂力 91/96/100 的神界之门、六界征服 2/4/6 界的六界归一、高武通天塔 15/24/30 层、赛尔精灵 60/80/100 级、修仙化神/大乘/渡劫、星创殖民 3/5/8 星、自走棋无尽 500/1500/3000 分、像素 15/30/50 级。进度读真实存档字段，奖励走各游戏发奖钩子，领取记录本地留存不重复发。西游杀与象棋因缺少可读成长字段，下一段先埋胜场统计再接。",
+  "fileName": "yaoting-1.6.2-win.zip",
   "parts": [
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.1/yaoting-1.6.1-win.zip.001",
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.1/yaoting-1.6.1-win.zip.002"
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.2/yaoting-1.6.2-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.2/yaoting-1.6.2-win.zip.002"
   ],
   "download": "",
   "mirror": ""
