@@ -1,10 +1,10 @@
 {
-  "version": "1.5.9",
-  "notes": "v1.5.9 修复内容（存档与奖励体系专项）：像素开放世界补齐整体存档，人物等级/经验/金币/血量/背包/装备/宠物/战兽与全部子系统统一落盘，并纳入云存档与存档码；赛尔竞技场、修仙宗门、西游妖王洞府、自走棋无尽积分与棋手积分并入存档与云存档，换设备不再丢进度；修复斗罗、高武、赛尔、像素、修仙、自走棋六款游戏成就与任务奖励不发放的问题（奖励回调改为作用域内发奖钩子）；修复自走棋存档码序列化失效（此前导入导出均为空）；斗罗大陆主菜单改为二次确认并自动保存。",
-  "fileName": "yaoting-1.5.9-win.zip",
+  "version": "1.6.0",
+  "notes": "v1.6.0 联机专项：十款游戏统一接入「实时对战 / 异步挑战」双通道，点开右下角悬浮球先选模式，两种玩法的区别写在卡片上。实时对战需要双方同时在线，建房拿 4 位房间号，同房间可见可聊天，发起切磋当场结算，掉线 60 秒内可重连；异步挑战不需要对方在线，生成挑战码发给好友或留到明天，对方随时粘贴应战。切磋用双方战力快照做确定性结算，两边看到的战报与胜负完全一致，输方也有参与奖。全球自走棋实时沿用其原生 WebRTC 全程同步，异步走挑战码；象棋原有棋盘同步、悔棋、求和全部保留。另修复大厅服务器端口被占用（如 QQ 机器人占 3000）时联机静默失效的问题，现在会自动向后探测端口并独占绑定。",
+  "fileName": "yaoting-1.6.0-win.zip",
   "parts": [
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.9/yaoting-1.5.9-win.zip.001",
-    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.5.9/yaoting-1.5.9-win.zip.002"
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.0/yaoting-1.6.0-win.zip.001",
+    "https://gitee.com/zhu-6666/yaoting-updates/releases/download/v1.6.0/yaoting-1.6.0-win.zip.002"
   ],
   "download": "",
   "mirror": ""
